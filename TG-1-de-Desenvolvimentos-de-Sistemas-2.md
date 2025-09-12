@@ -64,7 +64,7 @@ Segurança: evitar acesso não autorizado a cadastros e dados pessoais.
 
 Bibliotecário:
 
-Cadastrar usuário.
+Gerenciar usuário.
 
 Cadastrar livro.
 
@@ -86,13 +86,13 @@ Enviar aviso de atraso.
 
 ### 2. Casos de uso descritos de forma resumida:
 
-* **Cadastrar Usuário:** O bibliotecário fornece os dados do leitor. O sistema registra o novo usuário no banco de dados e confirma a operação.
+* **Cadastrar Usuário:** O Leitor fornece os seus dados ao sistema. O sistema registra o novo usuário no banco de dados e confirma a operação.
 
 * **Cadastrar Livro:** O bibliotecário informa os dados do livro. O sistema grava o livro no acervo e confirma a operação.
 
 * **Consultar Disponibilidade:** O leitor informa o título ou código do livro. O sistema pesquisa no acervo e apresenta o status (disponível ou emprestado).
 
-* **Registrar Empréstimo:** O bibliotecário seleciona o usuário e o livro desejado. O sistema valida se o usuário e o livro estão cadastrados, registra o empréstimo e define a data de devolução.
+* **Registrar Empréstimo:** O leitor reserva um livro e o bibliotecário seleciona o usuário e o livro desejado. O sistema valida se o usuário e o livro estão cadastrados, registra o empréstimo e define a data de devolução.
 
 * **Registrar Devolução:** O bibliotecário identifica o usuário e o livro devolvido. O sistema registra a devolução, altera o status do livro para disponível e atualiza o histórico.
 
@@ -120,19 +120,9 @@ Enviar aviso de atraso.
 
 **Fluxo Principal (de sucesso):**
 
-1. O bibliotecário solicita ao sistema a função "Registrar Empréstimo".
+1. O bibliotecário acessa ao sistema a função "Empréstimos Pendentes".
 
-1. O sistema solicita a identificação do usuário.
-
-1. O bibliotecário informa a identificação do usuário.
-
-1. O sistema confirma a existência do usuário.
-
-1. O sistema solicita a identificação do livro.
-
-1. O bibliotecário informa a identificação do livro.
-
-1. O sistema confirma a disponibilidade do livro.
+1. O Sistema verifica Disponibilidade do livro.
 
 1. O sistema registra o empréstimo e define a data de devolução.
 
@@ -140,15 +130,9 @@ Enviar aviso de atraso.
 
 **Fluxos de Exceção:**
 
-* **E1: Usuário não encontrado**
-
-1. No passo 4, se o usuário não existir, o sistema informa que não está cadastrado.
-
-1. O caso de uso é encerrado.
-
 * **E2: Livro indisponível**
 
-1. No passo 7, se o livro já estiver emprestado, o sistema informa indisponibilidade.
+1. No passo 2, se o livro já estiver emprestado, o sistema informa indisponibilidade.
 
 1. O caso de uso é encerrado.
 
