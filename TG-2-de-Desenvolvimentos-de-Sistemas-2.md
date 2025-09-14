@@ -63,4 +63,5 @@ Esta página é bastante simples: nela, o bibliotecário tem acesso às principa
 
 Esta pagina é tão simples quanto a anterior, aqui ele decide qual tipo de relatório ele ira gerar.
 
-
+## Link interativo do protótipo:
+https://www.figma.com/community/file/1548303741012797709/exenplo-de-wireframe-para-biblioteca 
