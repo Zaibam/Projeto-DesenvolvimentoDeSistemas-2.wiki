@@ -6,13 +6,12 @@
 
 ## Portal do Usuário → Módulos
 - **Autenticação:** necessário para realizar login e acesso ao sistema.
-- **Catálogo de Livros:** permite pesquisar obras e consultar disponibilidade.
+- **Catálogo:** permite pesquisar obras e consultar disponibilidade.
 - **Empréstimos:** possibilita visualizar, solicitar e renovar empréstimos.
 
 ## Portal do Administrador → Módulos
-- **Gestão de Usuários:** usado para cadastrar e administrar leitores.
-- **Catálogo de Livros:** permite gerenciar o acervo da biblioteca.
-- **Relatórios:** fornece acesso a dados e estatísticas do sistema.
+- **Usuários:** usado para cadastrar e administrar leitores.
+- **Catálogo:** permite gerenciar o acervo da biblioteca.
 
 ## Módulos → Banco de Dados
 Todos os módulos acessam o Banco de Dados para:
