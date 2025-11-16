@@ -19,6 +19,6 @@ Todos os módulos acessam o Banco de Dados para:
 - salvar alterações,
 - armazenar informações como livros, usuários e empréstimos.
 
-## Módulos → Serviço de Notificações
+## Empréstimos → Serviço de Notificações
 - **Empréstimos:** envia avisos de prazos, atrasos e confirmações.
 - **Gestão de Usuários:** envia mensagens de cadastro ou recuperação de senha.
